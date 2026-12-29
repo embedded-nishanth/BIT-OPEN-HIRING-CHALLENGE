@@ -1,0 +1,10 @@
+WEEK 1 - DAY 2 ENVIRONMENT VERIFICATION
+=======================================
+Python:
+Python 3.14.4
+Pip:
+pip 26.3.1 from /home/nishanth/venv/lib/python3.14/site-packages/pip (python 3.14)
+Git:
+git version 2.53.0
+Jupyter:
+7.7.0
