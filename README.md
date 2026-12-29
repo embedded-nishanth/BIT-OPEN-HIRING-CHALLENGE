@@ -43,3 +43,7 @@ Each domain contains WEEK-1, WEEK-2 and WEEK-3.
 
 To document weekly technical progress and maintain
 evidence of completed activities.
+=======
+# BIT-OPEN-HIRING-CHALLENGE
+BIT Open Hiring Challenge - NVIDIA, Microsoft and Infineon
+>>>>>>> bfb7e0abfae98d70b61683262b086d70afb1729b
