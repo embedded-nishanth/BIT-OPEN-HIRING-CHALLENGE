@@ -1,3 +1,0 @@
-Student: NISHANTH P
-Score: 10/10
-Percentage: 100.0%
